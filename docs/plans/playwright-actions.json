@@ -1,0 +1,26 @@
+{
+  "schema": "web_game_playwright_client/v1",
+  "actions": [
+    {
+      "name": "select-home-cell",
+      "buttons": ["left_mouse_button"],
+      "mouse_x": 180,
+      "mouse_y": 300,
+      "frames": 8
+    },
+    {
+      "name": "send-to-north-neutral",
+      "buttons": ["left_mouse_button"],
+      "mouse_x": 355,
+      "mouse_y": 175,
+      "frames": 10
+    },
+    {
+      "name": "wait-for-travel",
+      "buttons": [],
+      "mouse_x": 355,
+      "mouse_y": 175,
+      "frames": 180
+    }
+  ]
+}

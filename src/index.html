@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Phage Wars: Evolutionary Upgrades</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel">
+        <h1>Phage Wars: Evolutionary Upgrades</h1>
+        <p class="subtitle">Capture every colony by routing swarms between cells.</p>
+        <ul>
+          <li>Click a player colony, then click a destination to launch.</li>
+          <li>Cells regenerate over time; upgrades unlock at score milestones.</li>
+          <li><kbd>P</kbd> Pause, <kbd>R</kbd> Reset, <kbd>Enter</kbd> restart after game over.</li>
+        </ul>
+        <p id="status" class="status"></p>
+      </section>
+      <canvas id="game" width="960" height="600" aria-label="Phage Wars game canvas"></canvas>
+    </main>
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>
