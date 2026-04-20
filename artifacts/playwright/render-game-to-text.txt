@@ -1,0 +1,11 @@
+phase=running
+paused=false
+tick=39900
+score=0
+upgradeLevel=0
+nextUpgradeScore=150
+shotsTaken=0
+unitsInFlight=2
+cells_player=1
+cells_enemy=4
+cells_neutral=1
